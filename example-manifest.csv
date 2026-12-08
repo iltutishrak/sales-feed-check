@@ -1,0 +1,4 @@
+store,date,expected_records
+Downtown,2026-06-01,3
+Harbor,2026-06-01,0
+Midtown,2026-06-01,2
